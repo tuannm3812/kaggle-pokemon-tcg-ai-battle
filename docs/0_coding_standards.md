@@ -90,3 +90,11 @@ the files that happened to change. Use this sequence:
 Prefer one commit per coherent function-level change. Closely coupled generated
 notebooks and their builder belong together; unrelated experiments do not.
 Amend or force-push only with explicit approval when shared history exists.
+
+## Kaggle Submission Method
+
+This competition scores a packaged agent submission
+(`main.py`/`submission.tar.gz`), not a notebook run — the packaged-artifact
+exception in the shared `coding-standards/coding_standards.md` (§11) in the
+GitHub root applies here. Keep following the existing submission checklist in
+this doc (compile, smoke test, version log) before every submit.
